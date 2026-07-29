@@ -21,7 +21,7 @@ This repository contains the empirical implementation of Paper 2 of the doctoral
 
 ---
 
-## 🛠  Repository Structure
+## 📂 Repository Structure
 ```text
 European_FaaS_DEA/
 ├── data/ # Cleaned country‑year panel (from ENTSO‑E)
