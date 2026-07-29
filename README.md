@@ -35,3 +35,14 @@ European_FaaS_DEA/
 │ └── efficiency_scores.csv
 ├── requirements.txt
 └── README.md
+```
+---
+
+## 🚀 Getting Started
+
+```bash
+pip install -r requirements.txt
+jupyter notebook notebooks/sbm_analysis.ipynb
+```
+## 📄 License
+[MIT](https://opensource.org/licenses/MIT)
